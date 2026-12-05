@@ -1,3 +1,16 @@
+
+button.kosarba {
+    background-color: #263D35;
+    color: #D8C6A5;
+}
+
+button.kosarba:hover {
+    background-color: #A65E46;
+}
+
+
+
+
 main,
 header,
 footer,
