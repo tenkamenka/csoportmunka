@@ -10,11 +10,11 @@ nav {
 
 main {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-areas: "h h"
-        "n n"
-        "ar as"
-        "f f";
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-areas: "h h h"
+        "n n n"
+        "asb ar asj"
+        "f f f";
     border-style: solid;
     border-color: black;
 }
@@ -28,12 +28,16 @@ nav {
     grid-area: n
 }
 
+aside.bal {
+    grid-area: asb
+}
+
 article {
     grid-area: ar
 }
 
-aside {
-    grid-area: as
+aside.jobb {
+    grid-area: asj
 }
 
 footer {
@@ -57,8 +61,9 @@ footer {
         grid-template-areas:
             "h"
             "n"
+            "asb"
             "ar"
-            "as"
+            "asj"
             "f";
     }
 }
