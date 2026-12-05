@@ -6,11 +6,12 @@ aside,
 nav {
     border-style: solid;
     border-color: black;
+    border-width: 1px;
 }
 
 main {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 3fr 1fr;
     grid-template-areas: "h h"
         "n n"
         "ar as"
@@ -31,6 +32,13 @@ nav {
 article {
     grid-area: ar
 }
+
+section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
 
 aside {
     grid-area: as
