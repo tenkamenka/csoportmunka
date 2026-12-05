@@ -1,0 +1,27 @@
+ul {
+    list-style: none;
+}
+
+li {
+    background-color: #263D35;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #F6F1E7;
+    display: block;
+    border: 1px solid #A65E46;
+    padding: 8px;
+    margin: 5px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap:10px;
+    margin: 0;
+    padding: 0;
+}
