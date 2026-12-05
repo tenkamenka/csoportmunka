@@ -2,7 +2,10 @@
     padding: 20px;
     object-fit: cover;
     display: block;
+    transition: transform 0.3s ease; box-shadow 0.3s ease;
+    cursor: pointer;
 }
+
 
 .kosar_kupon {
     width: 200px;
@@ -49,6 +52,11 @@ th, td {
     padding: 3px;
     text-align: center;
     list-style: none;
+}
+
+button, textarea {
+    display: block;
+    margin: 0 auto;
 }
 
 
