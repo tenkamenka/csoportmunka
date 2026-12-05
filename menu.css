@@ -3,15 +3,15 @@ ul {
 }
 
 li {
-    background-color: crimson;
+    background-color: #263D35;
     text-align: center;
 }
 
 nav a {
     text-decoration: none;
-    color: cornflowerblue;
+    color: #F6F1E7;
     display: block;
-    border: 1px solid white;
+    border: 1px solid #A65E46;
     padding: 8px;
     margin: 5px;
     text-align: center;
