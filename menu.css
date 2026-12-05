@@ -2,8 +2,7 @@ ul {
     list-style: none;
 }
 
-li {
-    background-color: #263D35;
+nav li { 
     text-align: center;
 }
 
@@ -24,4 +23,44 @@ nav ul {
     gap:10px;
     margin: 0;
     padding: 0;
+    background-color: #D8C6A5;
+}
+
+header {
+    grid-area: h
+}
+
+nav {
+    grid-area: n
+}
+
+article {
+    grid-area: ar
+}
+
+
+aside {
+    grid-area: as
+}
+
+footer {
+    grid-area: f
+}
+
+@media screen and (max-width:600pX) {
+    nav ul {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "h"
+            "n"
+            "asb"
+            "ar"
+            "asj"
+            "f";
+    }
 }
