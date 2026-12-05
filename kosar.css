@@ -5,8 +5,9 @@
 }
 
 .kosar_kupon {
-    width: 100px;
+    width: 200px;
     padding: 20px;
+    float: right;
 }
 
 .kosar {
@@ -50,41 +51,27 @@ th, td {
     list-style: none;
 }
 
-header {
-    grid-area: h
-}
 
-nav {
-    grid-area: n
-}
-
-article {
-    grid-area: ar
-}
-
-
-aside {
-    grid-area: as
-}
-
-footer {
-    grid-area: f
+div.tablecontainer {
+  overflow-x: auto;
 }
 
 @media screen and (max-width:600pX) {
     nav ul {
         grid-template-columns: 1fr;
     }
-
-    main {
-        display: grid;
+.kosar {
+  
+    grid-template-columns: 1fr;
+}
+  main {
+     
         grid-template-columns: 1fr;
         grid-template-areas:
             "h"
             "n"
-            "asb"
             "ar"
-            "asj"
+            "as"
             "f";
     }
 }
