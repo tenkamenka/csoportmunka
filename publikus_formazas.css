@@ -10,13 +10,15 @@ body {
     color: #4A4038;
 }
 
-header {
-  display: grid;
-  background-color: #263d35;
-  color: #d8c6a5;
-  text-align: center;
+h2 {
+    color:#263d35;
 }
 
+h3 {
+    color: #A65E46;
+}
+
+header,
 footer {
   display: grid;
   background-color: #263d35;
