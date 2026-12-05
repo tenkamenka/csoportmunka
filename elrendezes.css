@@ -31,11 +31,14 @@ section {
 }
 
 section div {
+    color: white;
+    background-color: gray;
     border-style: solid;
     border-color: gray;
     padding: 5px; 
-    img {width: 100%;}
+    img {width: 100%;};
     margin: 10px;
+
 }
 
 aside {
@@ -55,6 +58,30 @@ h2 {
     margin: 10px 5px 10px 5px;
 }
 
+.kepala {
+text-align: justify;
+} 
+
+.asideszoveg {
+    text-align: justify;
+    padding: 5px
+}
+
+.asidetartalom {
+    background-color: white;
+    margin-top: 20px;
+}
+
+.asidekep {
+    text-align: center;
+    padding: 5px;
+}
+
+button {
+padding: 5px;
+display: block;
+margin: auto;
+}
 
 
 
