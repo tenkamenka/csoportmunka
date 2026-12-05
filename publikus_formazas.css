@@ -5,4 +5,13 @@ nav: bézs #D8C6A5
 Gombok ha ráviszed a kurzort: terrakotta #A65E46
 Szöveg: barna #4A4038
 
-
+footer {
+display: grid;
+grid-template-columns: 1fr;
+place-items: center;
+min-height: 90px;
+background-color: #263D35;
+color: #D8C6A5;
+text-align: center;
+border-radius: 6px;
+}
