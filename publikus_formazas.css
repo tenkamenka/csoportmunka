@@ -1,17 +1,25 @@
-
-Háttér: halvány bézs #F6F1E7
+/* Háttér: halvány bézs #fff3de
 Header, footer: zöld #263D35
 nav: bézs #D8C6A5
 Gombok ha ráviszed a kurzort: terrakotta #A65E46
 Szöveg: barna #4A4038
+sötét háttér előtt: bézs #D8C6A5 */
+
+body {
+    background-color: #fff3de;
+    color: #4A4038;
+}
+
+header {
+  display: grid;
+  background-color: #263d35;
+  color: #d8c6a5;
+  text-align: center;
+}
 
 footer {
-display: grid;
-grid-template-columns: 1fr;
-place-items: center;
-min-height: 90px;
-background-color: #263D35;
-color: #D8C6A5;
-text-align: center;
-border-radius: 6px;
+  display: grid;
+  background-color: #263d35;
+  color: #d8c6a5;
+  text-align: center;
 }
