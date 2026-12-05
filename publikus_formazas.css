@@ -5,6 +5,21 @@ Gombok ha ráviszed a kurzort: terrakotta #A65E46
 Szöveg: barna #4A4038
 sötét háttér előtt: bézs #D8C6A5 */
 
+*{
+    box-sizing: border-box;
+}
+main,
+header,
+footer,
+article,
+aside,
+nav {
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+    padding: 5px;
+}
+
 body {
     background-color: #fff3de;
     color: #4A4038;
