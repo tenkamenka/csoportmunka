@@ -60,8 +60,28 @@ h2 {
 
 .kepala {
 text-align: justify;
-}   
+} 
 
+.asideszoveg {
+    text-align: justify;
+    padding: 5px
+}
+
+.asidetartalom {
+    background-color: white;
+    margin-top: 20px;
+}
+
+.asidekep {
+    text-align: center;
+    padding: 5px;
+}
+
+button {
+padding: 5px;
+display: block;
+margin: auto;
+}
 
 
 
