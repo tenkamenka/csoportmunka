@@ -8,6 +8,6 @@ Könyvek árusítása
 - Kosár (Móni)
 
 ## Admin
-- Termékek (Móni)
+- Termékek (Attila)
 - Felhasználók (Eszti)
-- Rendelések (Attila)
+- Rendelések (Móni)
