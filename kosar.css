@@ -10,13 +10,37 @@
 }
 
 table {
-    width: 100%;
+    width: 95%;
     border-collapse: collapse;
     background-color: #D8C6A5;
+    margin: 20px;
+
 }
 
 th, td {
     border-bottom: 1 px solid #A65E46;
     padding: 3px;
     text-align: left;
+}
+
+.kosar_p {
+    width: 50%;
+    border-collapse: collapse;
+    background-color: #D8C6A5;
+    margin: 20px;
+    border-bottom: 1 px solid #A65E46;
+    padding: 3px;
+    text-align: center;
+    font-size: 2em;
+}
+
+.kosar_li {
+    width: 20%;
+    border-collapse: collapse;
+    background-color: #D8C6A5;
+    margin: 20px;
+    border-bottom: 1 px solid #A65E46;
+    padding: 3px;
+    text-align: center;
+    list-style: none;
 }
