@@ -1,4 +1,8 @@
 
+div.ar {
+    background-color: white;
+}
+
 button.kosarba {
     background-color: #263D35;
     color: #D8C6A5;
@@ -7,9 +11,6 @@ button.kosarba {
 button.kosarba:hover {
     background-color: #A65E46;
 }
-
-
-
 
 main,
 header,
@@ -31,7 +32,6 @@ main {
     border-style: solid;
     border-color: black;
 }
-
 
 header {
     grid-area: h
@@ -56,12 +56,6 @@ aside.jobb {
 footer {
     grid-area: f
 }
-
-
-
-
-
-
 
 @media screen and (max-width:600pX) {
     nav ul {
