@@ -3,3 +3,20 @@
     object-fit: cover;
     display: block;
 }
+
+.kosar {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #D8C6A5;
+}
+
+th, td {
+    border-bottom: 1 px solid #A65E46;
+    padding: 3px;
+    text-align: left;
+}
